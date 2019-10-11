@@ -6,7 +6,7 @@ Install-Package BeetleX.CodeBenchmark -Version 1.0.8
 ```
 ## 实现一个HTTP压测
 引用组件后就可以编写具体的测试用例,测试用例编写必须符合组件测试要求,所以需要实现一个接口来编写测试代码,接口描述如下:
-```
+``` csharp
     public interface IExample:IDisposable
     {
         void Initialize(Benchmark benchmark);
@@ -14,7 +14,7 @@ Install-Package BeetleX.CodeBenchmark -Version 1.0.8
     }
 ```
 ## HTTP压测逻辑代码
-```
+``` csharp
     [System.ComponentModel.Category("TCP")]
     class HttpGet : IExample
     {
@@ -54,7 +54,7 @@ Install-Package BeetleX.CodeBenchmark -Version 1.0.8
 ## 启动压测
 
 当测试用例写好后就需要进行测试，通过以下简单代码即可以打开测试管理
-```
+``` csharp
             Benchmark benchmark = new Benchmark();
             benchmark.Register(typeof(Program).Assembly);
             benchmark.Start();//在本地打开管理服务，服务端口默信是9090
@@ -103,7 +103,7 @@ Install-Package BeetleX.CodeBenchmark -Version 1.0.8
 组件也支持多用例压测对比，只需要在测试的时候选择多个测试用例即可。接下来简单地测试一下不同`json`组件序列化的性能对比。
 测试分别有`Newtonsoft.Json`,`Utf8Json`,`SwifterJson`和`spanJson`.相应代码如下:
 - Newtonsoft.Json
-```
+``` csharp
     [System.ComponentModel.Category("Serializer-Stream")]
     class Newtonsoft_Stream : CodeBenchmark.IExample
     {
@@ -139,7 +139,7 @@ Install-Package BeetleX.CodeBenchmark -Version 1.0.8
     }
 ```
 - Utf8Json
-```
+``` csharp
     [System.ComponentModel.Category("Serializer-Stream")]
     class Utf8Json_Stream : CodeBenchmark.IExample
     {
@@ -166,7 +166,7 @@ Install-Package BeetleX.CodeBenchmark -Version 1.0.8
     }
 ```
 - SwifterJson
-```
+``` csharp
     [System.ComponentModel.Category("Serializer-Stream")]
     class Swifter_Stream : CodeBenchmark.IExample
     {
@@ -192,7 +192,7 @@ Install-Package BeetleX.CodeBenchmark -Version 1.0.8
     }
 ```
 - SpanJson
-```
+``` csharp
     [System.ComponentModel.Category("Serializer-Stream")]
     class Span_Stream : CodeBenchmark.IExample
     {
