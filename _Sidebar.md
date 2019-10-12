@@ -34,5 +34,11 @@
 * [Javascript插件](https://github.com/IKende/FastHttpApi/wiki/JavaScript%E6%8F%92%E4%BB%B6)
 * [使用Autofac注入](https://github.com/IKende/FastHttpApi/wiki/%E4%BD%BF%E7%94%A8Autofac%E6%B3%A8%E5%85%A5)
 * [使用Hosting和DI注入](https://github.com/IKende/FastHttpApi/wiki/Hosting%E5%92%8CDI%E6%B3%A8%E5%85%A5%E6%8E%A7%E5%88%B6%E5%99%A8)
+## HttpClient
+* [使用](https://github.com/IKende/HttpClients/wiki/%E4%BD%BF%E7%94%A8)
+* [Header和QueryString配置](https://github.com/IKende/HttpClients/wiki/%E8%AE%BE%E7%BD%AEHeader%E5%92%8CQueryString)
+* [自定义提交格式](https://github.com/IKende/HttpClients/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E6%8F%90%E4%BA%A4%E6%A0%BC%E5%BC%8F)
+* [负载处理](https://github.com/IKende/HttpClients/wiki/%E8%B4%9F%E8%BD%BD%E4%B8%8E%E5%B9%B6%E5%8F%91%E5%A4%84%E7%90%86)
+* [WebSocket](https://github.com/IKende/HttpClients/wiki/WebSocket)
 ## 自定义并发测试
 * [使用](https://github.com/IKende/CodeBenchmarkDoc/wiki)
